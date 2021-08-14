@@ -1,6 +1,4 @@
 ### ## 📁 프로젝트를 진행하면서 고민했던 여러가지 이슈들
 
 ***
-1. 에러처리 대한 어떤 방식으로 통일화 할것인가. 
-
-_[👉Click](https://devseok.tistory.com/13)_
+1. 에러처리 대한 어떤 방식으로 통일화 할것인가.  _[👉Click](https://devseok.tistory.com/13)_
